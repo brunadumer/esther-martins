@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -41,13 +41,21 @@
     </header>
 
     <!-- ========== HERO ========== -->
+    <!-- Estilo do Canva que a Esther escolheu: foto sobre fundo taupe, monograma ao fundo, nome em itálico -->
     <section class="hero" id="inicio">
+        <span class="hero-monograma" aria-hidden="true">EM</span>
+        <!-- EDITÁVEL: Foto principal. Para trocar pela foto profissional, use de preferência PNG/WebP com o fundo recortado -->
+        <picture class="hero-foto">
+            <source srcset="images/esther-retrato.webp" type="image/webp">
+            <img src="images/esther-retrato.png" alt="Esther Martins, esteticista em Curitiba" width="479" height="770" fetchpriority="high">
+        </picture>
         <div class="container">
             <div class="hero-content">
                 <span class="eyebrow">Estética facial e corporal · Curitiba</span>
-                <!-- EDITÁVEL: Título principal (frase da bio do Instagram) -->
-                <h1>Beleza com ciência, <em>elegância</em> e naturalidade</h1>
-                <p class="hero-subtitle">Tratamentos personalizados para cuidar, prevenir e valorizar a sua beleza, com técnica, estratégia e um olhar atento para a individualidade de cada pele.</p>
+                <h1>Esther<br>Martins</h1>
+                <!-- EDITÁVEL: Frase da bio do Instagram -->
+                <p class="hero-tagline">Beleza com ciência, elegância e naturalidade</p>
+                <p class="hero-subtitle">Tratamentos personalizados para cuidar, prevenir e valorizar a sua beleza, com técnica e um olhar atento para a individualidade de cada pele.</p>
                 <div class="hero-buttons">
                     <!-- EDITÁVEL: Link da agenda online (?s=1 abre direto na avaliação) -->
                     <a href="https://agenda-esther.gddigital.com.br/?s=1" class="btn btn-primary">Agendar minha avaliação</a>
@@ -56,8 +64,8 @@
                 <!-- Números divulgados pela própria Esther (bio do Instagram e site no Canva) -->
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">+1.500</span>
-                        <span class="stat-label">pacientes atendidas</span>
+                        <span class="stat-number">+1.5k</span>
+                        <span class="stat-label">pacientes</span>
                     </div>
                     <div class="stat">
                         <span class="stat-number">7 anos</span>
@@ -67,18 +75,6 @@
                         <span class="stat-number">12+</span>
                         <span class="stat-label">especializações</span>
                     </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="hero-arch">
-                    <picture>
-                        <source srcset="images/esther-retrato.webp" type="image/webp">
-                        <img src="images/esther-retrato.png" alt="Esther Martins, esteticista em Curitiba" class="hero-portrait" width="479" height="770">
-                    </picture>
-                </div>
-                <div class="floating-badge">
-                    <strong>Avaliação personalizada</strong>
-                    <span>sem compromisso</span>
                 </div>
             </div>
         </div>
@@ -139,31 +135,37 @@
                     <span class="servico-num">01</span>
                     <h3>Protocolos de pele</h3>
                     <p>Protocolos personalizados para cuidar da saúde da pele, prevenir sinais e revelar uma aparência mais luminosa e equilibrada.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=2" class="servico-link" aria-label="Agendar protocolos de pele">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
                 <article class="servico-card">
                     <span class="servico-num">02</span>
                     <h3>Limpeza de pele</h3>
                     <p>Higienização profunda, extração cuidadosa e hidratação para uma pele renovada, sem agredir a barreira cutânea.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=3" class="servico-link" aria-label="Agendar limpeza de pele">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
                 <article class="servico-card">
                     <span class="servico-num">03</span>
                     <h3>Bioestimulador de colágeno</h3>
                     <p>Estímulo à produção natural de colágeno para melhorar firmeza, textura e qualidade da pele de forma progressiva.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=4" class="servico-link" aria-label="Agendar bioestimulador de colágeno">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
                 <article class="servico-card">
                     <span class="servico-num">04</span>
                     <h3>Ácido hialurônico</h3>
                     <p>Hidratação e reposição de volume com resultado natural, respeitando os traços e a harmonia do rosto.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=5" class="servico-link" aria-label="Agendar ácido hialurônico">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
                 <article class="servico-card">
                     <span class="servico-num">05</span>
                     <h3>Lábios</h3>
                     <p>Cuidado e realce dos lábios para mais hidratação, contorno e cor, sempre com naturalidade.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=6" class="servico-link" aria-label="Agendar lábios">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
                 <article class="servico-card">
                     <span class="servico-num">06</span>
                     <h3>Drenagem linfática</h3>
                     <p>Redução de inchaço e retenção de líquidos, inclusive como apoio na recuperação pós-operatória.</p>
+                    <a href="https://agenda-esther.gddigital.com.br/?s=7" class="servico-link" aria-label="Agendar drenagem linfática">Agendar <span aria-hidden="true">↗</span></a>
                 </article>
             </div>
             <div class="servicos-cta">
